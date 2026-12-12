@@ -1,0 +1,25 @@
+{
+  "tools": [
+    {
+      "id": "demo-status",
+      "server": "demo",
+      "name": "status",
+      "description": "Read storage status",
+      "tags": [
+        "storage",
+        "health"
+      ],
+      "read_only": true
+    },
+    {
+      "id": "demo-change",
+      "server": "demo",
+      "name": "change",
+      "description": "Change storage setting",
+      "tags": [
+        "storage"
+      ],
+      "read_only": false
+    }
+  ]
+}

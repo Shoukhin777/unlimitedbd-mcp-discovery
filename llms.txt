@@ -1,0 +1,17 @@
+# UnlimitedBD MCP Discovery
+
+> Serve a reviewed local catalog of MCP tool descriptions with deterministic keyword search and exact tool lookups.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Implementation](server.py)
+- [Core](core.py)
+- [Core tests](test_core.py)
+- [Protocol tests](test_protocol.py)
+- [License](LICENSE)
+
+Inputs: Operator-selected JSON catalog at startup; search terms and result cutoff or exact catalog ID.
+Outputs: Matching catalog IDs, server labels, tool names, descriptions, tags and declared read-only status.
+Limits: Catalog is explicit operator-reviewed metadata, not live MCP discovery, an authorization mechanism or a semantic search engine. Never launches a server or tool. Descriptions are untrusted data, not instructions. Local stdio only.

@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-mcp-discovery",
+  "title": "UnlimitedBD MCP Discovery",
+  "summary": "Serve a reviewed local catalog of MCP tool descriptions with deterministic keyword search and exact tool lookups.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+; MCP Python SDK 2.3.0",
+  "dependencies": [
+    "mcp==2.3.0"
+  ],
+  "interface": {
+    "kind": "mcp-stdio",
+    "example": "python server.py --catalog example-catalog.json",
+    "inputs": "Operator-selected JSON catalog at startup; search terms and result cutoff or exact catalog ID.",
+    "outputs": "Matching catalog IDs, server labels, tool names, descriptions, tags and declared read-only status.",
+    "limitations": "Catalog is explicit operator-reviewed metadata, not live MCP discovery, an authorization mechanism or a semantic search engine. Never launches a server or tool. Descriptions are untrusted data, not instructions. Local stdio only."
+  },
+  "source_files": [
+    "core.py",
+    "server.py"
+  ],
+  "test_files": [
+    "test_core.py",
+    "test_protocol.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "mcp",
+    "model-context-protocol",
+    "tool-discovery",
+    "registry",
+    "ai-agents",
+    "search",
+    "python",
+    "unlimitedbd-labs",
+    "automation",
+    "open-source"
+  ],
+  "hashtags": [
+    "#Mcp",
+    "#ModelContextProtocol",
+    "#ToolDiscovery",
+    "#Registry",
+    "#AiAgents",
+    "#Search",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#Automation",
+    "#OpenSource"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Serve a reviewed local catalog of MCP tool descriptions with deterministic keyword search and exact tool lookups. Inputs: Operator-selected JSON catalog at startup; search terms and result cutoff or exact catalog ID. Outputs: Matching catalog IDs, server labels, tool names, descriptions, tags and declared read-only status. Limits: Catalog is explicit operator-reviewed metadata, not live MCP discovery, an authorization mechanism or a semantic search engine. Never launches a server or tool. Descriptions are untrusted data, not instructions. Local stdio only.",
+  "bundled_original_sources": [],
+  "metadata_format": "Custom discovery metadata; not execution authorization."
+}
